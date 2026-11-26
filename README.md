@@ -21,7 +21,7 @@ VibeChat is a private messaging web application. People register with a unique u
 - Light and dark themes persisted in localStorage
 - Responsive layout: bottom navigation on mobile, sidebar on desktop
 - Terms of Service page, favicon, 404 page
-- Security: Helmet, CORS allowlist, rate limiting, authorization checks on every conversation and message, parameterized SQL, file type and size validation on the server
+- Security: Helmet, CORS allowlist, rate limiting, authorization checks on every conversation and message, parameterized SQL, file type and size    validation on the server
 
 ## Technology stack
 
@@ -44,9 +44,9 @@ vibechat/
 │   │   │   ├── chat/           # MessageBubble, Composer, MediaViewer
 │   │   │   ├── common/         # BrandMark logo
 │   │   │   └── ui/             # Avatar, Toast, Skeleton, EmptyState, Spinner
-│   │   ├── context/            # Auth, Theme, Conversations providers
-│   │   ├── hooks/              # useAuth, useDebounce, useMediaQuery, ...
-│   │   ├── layouts/            # AppLayout (sidebar + bottom nav)
+│   │   ├── context/                 # Auth, Theme, Conversations providers
+│   │   ├── hooks/                 # useAuth, useDebounce, useMediaQuery, ...
+│   │   ├── layouts/               # AppLayout (sidebar + bottom nav)
 │   │   ├── pages/
 │   │   │   ├── auth/           # Login, Register, ForgotPassword, Terms
 │   │   │   └── app/            # Messages, Chat, Search, Profile, UserProfile, Settings
